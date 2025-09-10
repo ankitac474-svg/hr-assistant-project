@@ -49,3 +49,6 @@ hr-assistant-project/
 │ └── node_modules/ # Installed dependencies (ignored in git)
 │
 └── README.md # Project documentation
+
+# hr-assistant-project
+hr-assistant-project
