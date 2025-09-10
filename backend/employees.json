@@ -1,0 +1,281 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "skills": [
+        "Python",
+        "React",
+        "AWS"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "E-commerce Platform",
+        "Healthcare Dashboard"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 2,
+      "name": "Ravi Kumar",
+      "skills": [
+        "Java",
+        "Spring",
+        "Docker",
+        "Kubernetes"
+      ],
+      "experience_years": 6,
+      "projects": [
+        "Banking KYC",
+        "Microservices Migration"
+      ],
+      "availability": "busy"
+    },
+    {
+      "id": 3,
+      "name": "Maria Garcia",
+      "skills": [
+        "Python",
+        "Django",
+        "PostgreSQL"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Telemedicine App",
+        "CRM Revamp"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 4,
+      "name": "Chen Wei",
+      "skills": [
+        "React Native",
+        "TypeScript",
+        "Redux"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Fitness Tracker",
+        "POS Mobile App"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 5,
+      "name": "Aisha Khan",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Node.js"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "IoT Data Pipeline",
+        "Fraud Analytics"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 6,
+      "name": "Liam O'Connor",
+      "skills": [
+        ".NET",
+        "C#",
+        "Azure",
+        "SQL Server"
+      ],
+      "experience_years": 7,
+      "projects": [
+        "HRMS",
+        "Payroll System"
+      ],
+      "availability": "busy"
+    },
+    {
+      "id": 7,
+      "name": "Sophia Rossi",
+      "skills": [
+        "React",
+        "Node.js",
+        "GraphQL"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "EdTech LMS",
+        "E-commerce UI"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 8,
+      "name": "Diego Fernandez",
+      "skills": [
+        "Python",
+        "ML",
+        "Pandas",
+        "NLP"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "Healthcare NLP",
+        "Churn Prediction"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 9,
+      "name": "Emma Brown",
+      "skills": [
+        "Go",
+        "Docker",
+        "AWS",
+        "gRPC"
+      ],
+      "experience_years": 6,
+      "projects": [
+        "Realtime Analytics",
+        "Video Processing"
+      ],
+      "availability": "busy"
+    },
+    {
+      "id": 10,
+      "name": "Arjun Mehta",
+      "skills": [
+        "Python",
+        "Flask",
+        "MongoDB",
+        "Docker"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Healthcare Claims",
+        "Chatbot"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 11,
+      "name": "Noah Smith",
+      "skills": [
+        "React Native",
+        "Expo",
+        "Firebase"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Courier App",
+        "Retail Mobile App"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 12,
+      "name": "Haruki Tanaka",
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python"
+      ],
+      "experience_years": 8,
+      "projects": [
+        "Infra-as-Code",
+        "MLOps Platform"
+      ],
+      "availability": "busy"
+    },
+    {
+      "id": 13,
+      "name": "Olivia Davis",
+      "skills": [
+        "Data Engineering",
+        "Spark",
+        "Airflow"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "Data Lake",
+        "ETL Modernization"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 14,
+      "name": "Vikram Singh",
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "RxJS"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Insurance Portal",
+        "Healthcare UI"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 15,
+      "name": "Maya Patel",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "AWS"
+      ],
+      "experience_years": 6,
+      "projects": [
+        "Telehealth APIs",
+        "DevOps Toolkit"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 16,
+      "name": "Jacob Lee",
+      "skills": [
+        "React",
+        "Next.js",
+        "Node.js"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Marketing Site",
+        "Internal Dashboards"
+      ],
+      "availability": "available"
+    },
+    {
+      "id": 17,
+      "name": "Sara Nasser",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "NLP"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "Medical NER",
+        "Call Center QA"
+      ],
+      "availability": "busy"
+    },
+    {
+      "id": 18,
+      "name": "Mark Evans",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Helm"
+      ],
+      "experience_years": 7,
+      "projects": [
+        "Platform SRE",
+        "Cost Optimization"
+      ],
+      "availability": "available"
+    }
+  ]
+}
